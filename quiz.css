@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+h1{
+    padding-left: 50px;
+    margin-bottom: 8px;
+}
+body{
+    font-size: 20px;
+    background-color: aqua;
+
+}
+header{
+    background-color: white;
+    height: 500px;
+    width: 400px;
+    margin:40px auto;
+
+ border: 2px solid red;
+ border-radius: 10px;
+}
+#options{
+    display: grid;
+ gap: 20px;
+
+}
+button{
+    background-color: transparent;
+    height: 80px;
+    
+    border-radius: 5px;
+    
+    
+}
+
+.optionbuttons{
+    width: 300px;
+    padding: 30px;
+    font-size: 19px;
+ 
+} 
+#container{
+ padding-left: 50px;
+}
